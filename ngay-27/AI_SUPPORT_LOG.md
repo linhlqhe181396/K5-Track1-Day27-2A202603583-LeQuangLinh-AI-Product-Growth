@@ -4,5 +4,7 @@ Ghi việc nào AI làm, việc nào bạn làm, và bạn kiểm lại thế n�
 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 |---|---|---|
-| <!-- TODO: ví dụ "Phân tầng 8 chỉ số" --> | <!-- TODO: ví dụ "AI soi, tôi quyết" --> | <!-- TODO: ví dụ "AI đòi thêm NPS; từ chối vì không viết được cột predicts" --> |
-| | | |
+| Chọn và phân tầng 8 chỉ số | AI đề xuất; tôi quyết | Tự đối chiếu mô hình B2C và loại bỏ NPS vì không viết được predicts thực tế |
+| Suy ngưỡng chi phí AI và hoàn vốn CAC | Tôi tính; AI soi sau | Tự nhân trọng số 90%×28.000đ +10%×85.000đ =33.700đ và tính 420.000÷71.000≈5,92 tháng |
+| Viết 5 luật xử lý | AI chỉ ra phản xạ sai; tôi sửa | Từ chối hành động "đánh giá lại"; giữ động từ dừng, giới hạn hoặc rút luồng với số và khung thời gian |
+| Tô màu dashboard bằng Khối 2 | Tôi so ánh; AI không lấy dữ liệu thay | Đối chiếu từng số với ngưỡng đã commit trước; giữ R1=13% màu đỏ và không sửa ngưỡng |

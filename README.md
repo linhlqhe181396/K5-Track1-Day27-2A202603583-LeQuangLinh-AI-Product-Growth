@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: R1 · Retention W6 đang 13% màu ĐỎ
+- Luật chạy đầu tiên: Luật 2, vì R1 13% vượt ngưỡng đỏ dưới 30% và đợt sau chiến dịch cần kết thúc
+- Tôi sẽ KHÔNG: Mở rộng chương trình thưởng giới thiệu khi chưa xác nhận retention của 2 đợt liên tiếp
