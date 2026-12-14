@@ -4,14 +4,14 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Cá nhân tải Keeply và tự thanh toán gói 99.000đ/tháng.
+- Ai dùng: Chính người trả tiền mở app, ghi cuộc họp và xem biên bản hằng tuần.
+- Chạm người dùng cuối: Không có bên trung gian; Keeply chạm trực tiếp người dùng qua ứng dụng trên thiết bị của họ.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Chúng tôi là B2C vì cá nhân tự trả gói và chính họ dùng Keeply hằng tuần, không có nhà trung gian chặn dữ liệu hoặc thương hiệu.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
@@ -23,9 +23,12 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Activation tuần đầu | Đo được hôm nay | Khối 2: 4.080 người có biên bản ngay ngày đầu / 12.000 đăng ký |
+| Retention tuần 6 | Đo được hôm nay | Khối 2: bảng cohort, tỷ lệ còn dùng của mỗi đợt ở W6 |
+| Tỷ lệ dùng thử → trả tiền | Đo được hôm nay | Khối 2: 5,1% |
+| Nhóm dùng nặng | Chưa đo được, làm được trong 2 tuần | Cần gắn sự kiện ghi ít nhất 4 biên bản/tuần và báo cáo theo tài khoản |
+| Người dùng hoạt động hàng tuần | Chưa đo được, làm được trong 2 tuần | Cần dữ liệu 7 ngày và sự kiện giữ chuỗi dùng |
+| CAC | Đo được hôm nay | Khối 1: 420.000đ/người trả tiền |
+| LTV/CAC | Chưa đo được, làm được trong 2 tuần | Cần cohort theo tháng để tính thời gian giữ chân; có thể suy ngược từ Khối 1 |
+| Hoàn vốn CAC | Chưa đo được, làm được trong 2 tuần | Cần số lãi gộp tháng và báo cáo CAC theo đợt |
+| Chi phí AI mỗi người trả tiền | Đo được hôm nay | Khối 1: 28.000đ/tháng trung bình; 85.000đ cho 10% dùng nặng |
