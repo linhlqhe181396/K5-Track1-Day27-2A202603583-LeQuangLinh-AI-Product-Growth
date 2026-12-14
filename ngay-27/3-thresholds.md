@@ -12,9 +12,9 @@ Mỗi chỉ số trong `2-metrics.csv` một dòng, cùng `id`. Cột "Nguồn" 
 |---|---|---|---|---|---|---|
 | A1 | Kích hoạt ngày đầu | ≥ 40% | 35-39,9% | < 35% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | 34% trong Khối 2 là điểm xuất phát; mức xanh yêu cầu tăng gần 6 điểm phần trăm thay vì giả định 34% đã tốt |
 | R1 | Retention W6 | ≥ 35% | 30-34,9% | < 30% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | Đợt tốt 35%; đợt sau 32%; đợt quảng cáo chỉ 13%, nên 30% là ranh giới dừng suy thoái |
-| H1 | Tỷ lệ người dùng nặng | ≥ 15% | 10-14,9% | < 10% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | Tỷ lệ nặng chưa có trong Khối 2; bắt đầu bằng 15% là giả thuyết cần 2 chu kỳ xác nhận |
+| H1 | Tỷ lệ người dùng nặng | ≥ 15% | 10-14,9% | < 10% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | 10% là giả thuyết vận hành: nếu dưới 1/10 người trả tiền dùng nặng thì thói quen dùng thường xuyên có thể quá hẹp; cần kiểm chứng 2 chu kỳ, không phải benchmark ngành |
 | P1 | Dùng thử → trả tiền | ≥ 5,1% | 4,5-5,09% | < 4,5% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | Khối 2 ghi 5,1%; mức xanh giữ đúng điểm hiện tại, vàng cho phép sai lệch 0,6 điểm phần trăm |
-| AIC | Chi phí AI bình quân mỗi người trả tiền | ≤ 28.000đ | 28.001-33.700đ | > 33.700đ | TỰ TÍNH: xem phép tính AIC | Chi phí cơ sở 28.000đ; trên 33.700đ tăng chi phí do cấu trúc người dùng nặng |
+| AIC | Chi phí AI bình quân mỗi người trả tiền | ≤ 28.000đ | 28.001-29.000đ | > 29.000đ | TỰ TÍNH: xem phép tính AIC | Chi phí bình quân hiện tại 28.000đ; trên 29.000đ lãi gộp tháng thấp hơn 70.000đ nên không còn hoàn vốn CAC trong 6 tháng |
 | W1 | Retention W1 | ≥ 55% | 45-54,9% | < 45% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | Khối 2 có đợt 58/55/49; 55% tách đợt tốt khỏi đợt sau chiến dịch chỉ đạt 49% |
 | G1 | Người trả tiền cuối tháng | ≥ 650 | 610-649 | < 610 | TỰ TÍNH: xem phép tính G1 | Số hiện tại 610; xanh yêu cầu thêm 40 người, xấp xỉ 6,6% tăng trưởng |
 | GM1 | Hoàn vốn CAC | ≤ 6 tháng | 6-8 tháng | > 8 tháng | TỰ TÍNH: xem phép tính GM1 | Mục tiêu Khối 1 yêu cầu hoàn vốn CAC tối đa 6 tháng |
@@ -26,11 +26,12 @@ Mỗi ngưỡng TỰ TÍNH một mục `### <id>`. Suy ngược từ Khối 1 c�
 ### AIC
 
 - Giá gói tháng = 99.000đ.
-- Chi phí AI bình quân cơ sở = 28.000đ/người/tháng.
-- Chi phí AI 10% người dùng nặng = 85.000đ/người/tháng.
-- Chi phí bình quân theo trọng số = (90% × 28.000đ) + (10% × 85.000đ).
-- (0,90 × 28.000đ) + (0,10 × 85.000đ) = 25.200đ + 8.500đ = 33.700đ/người/tháng.
-- Vì vậy đỏ khi chi phí AI bình quân > 33.700đ.
+- Mục tiêu hoàn vốn CAC ≤ 6 tháng; CAC = 420.000đ.
+- Lãi gộp tối thiểu mỗi tháng = 420.000đ ÷ 6 = 70.000đ.
+- Chi phí AI tối đa = 99.000đ - 70.000đ = 29.000đ/người/tháng.
+- Phép tính máy: 99000 - 70000 = 29000.
+- Chi phí bình quân hiện tại 28.000đ là xanh; 28.001–29.000đ là vùng cảnh báo; trên 29.000đ vi phạm điều kiện hoàn vốn.
+- Chi phí 85.000đ của nhóm dùng nặng là riêng nhóm đó, không được cộng trọng số với mức bình quân 28.000đ khi chưa biết chi phí của 90% còn lại.
 
 ### GM1
 

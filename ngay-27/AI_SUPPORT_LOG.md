@@ -4,7 +4,7 @@ Ghi việc nào AI làm, việc nào bạn làm, và bạn kiểm lại thế n�
 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 |---|---|---|
-| Chọn và phân tầng 8 chỉ số | AI đề xuất; tôi quyết | Tự đối chiếu mô hình B2C và loại bỏ NPS vì không viết được predicts thực tế |
-| Suy ngưỡng chi phí AI và hoàn vốn CAC | Tôi tính; AI soi sau | Tự nhân trọng số 90%×28.000đ +10%×85.000đ =33.700đ và tính 420.000÷71.000≈5,92 tháng |
-| Viết 5 luật xử lý | AI chỉ ra phản xạ sai; tôi sửa | Từ chối hành động "đánh giá lại"; giữ động từ dừng, giới hạn hoặc rút luồng với số và khung thời gian |
-| Tô màu dashboard bằng Khối 2 | Tôi so ánh; AI không lấy dữ liệu thay | Đối chiếu từng số với ngưỡng đã commit trước; giữ R1=13% màu đỏ và không sửa ngưỡng |
+| Chọn mô hình và soạn bản nháp metrics/rules/dashboard | AI soạn theo lựa chọn A · Keeply; người nộp cung cấp thông tin cá nhân và chọn bài | Đối chiếu các số đã dùng với docs/02 và docs/08; cần đối chiếu bộ chỉ số B2C với slide Day 27 trên LMS trước khi nộp |
+| Tính ngưỡng chi phí AI và hoàn vốn CAC | AI tính; người nộp cần tự kiểm | Tính lại từ Khối 1: 420.000÷6=70.000đ lãi gộp/tháng; 99.000-70.000=29.000đ chi phí AI tối đa. Bỏ phép tính ban đầu 33.700đ vì giả định 28.000đ là mức của 90% còn lại không có căn cứ; người nộp chấp nhận chỉnh sửa có giải thích dù lịch sử commit đã có dashboard |
+| Gợi ý ban đầu về luật và màu dashboard | AI đề xuất; người nộp cần rà lại | Sửa “Luật 2 chạy ngay” thành “chưa đủ 2 cohort”; đổi W1=49% thành VÀNG theo ngưỡng 45-54,9%; AIC và GM1 để XÁM vì Khối 2 không có số tháng đầu |
+| Kiểm tra hình thức | AI chạy scripts/kiem_nop_bai.py | Script báo các trường/cổng/luật đủ cấu trúc; người nộp vẫn cần xác nhận lập luận và tự kiểm số trước khi nộp |

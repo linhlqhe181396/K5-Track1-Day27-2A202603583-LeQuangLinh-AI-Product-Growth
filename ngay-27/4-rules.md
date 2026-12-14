@@ -29,7 +29,7 @@
 - KHÔNG THÌ: Không hạ giá gói trong khi chưa biết bẫy nào làm người dùng không chuyển đổi
 
 ## Luật 5 · AIC ⏹
-- NẾU: AIC > 33.700đ/người/tháng
+- NẾU: AIC > 29.000đ/người/tháng
 - TRONG: 2 tháng liên tiếp
 - VÀ: tổng ít nhất 610 người trả tiền
 - THÌ: Tắt tính năng AI đắt nhất không mang lại kích hoạt và chuyển sang mô hình nhỏ hơn
