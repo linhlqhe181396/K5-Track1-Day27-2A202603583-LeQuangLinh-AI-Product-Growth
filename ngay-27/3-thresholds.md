@@ -39,11 +39,12 @@ Mỗi ngưỡng TỰ TÍNH một mục `### <id>`. Suy ngược từ Khối 1 c�
 - Lãi gộp bình quân = 99.000đ - 28.000đ = 71.000đ/người/tháng.
 - CAC = 420.000đ/người.
 - Hoàn vốn CAC = 420.000đ ÷ 71.000đ ≈ 5,92 tháng.
+- Cách tính máy: 420000 ÷ 71000 = 5,92 tháng.
 - Mục tiêu Khối 1: hoàn vốn ≤ 6 tháng, nên xanh là ≤ 6 tháng.
 
 ### G1
 
 - Hệ thống bắt đầu có 610 người trả tiền.
 - Mốc vàng giữ 610-649 người; đỏ dưới 610.
-- Mốc xanh 650 là 40 người thêm, xấp xỉ 6,6% tăng so với 610.
+- Mốc xanh 650 = 610 người + 40 người, tức ≈ 6,6% tăng so với 610 người.
 - Đây là mục tiêu giai đoạn 90 ngày, không phải mục tiêu tự tính kinh tế; cách tính chỉ minh họa mức tăng 40 người.
