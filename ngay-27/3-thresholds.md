@@ -16,7 +16,7 @@ Mỗi chỉ số trong `2-metrics.csv` một dòng, cùng `id`. Cột "Nguồn" 
 | P1 | Dùng thử → trả tiền | ≥ 5,1% | 4,5-5,09% | < 4,5% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | Khối 2 ghi 5,1%; mức xanh giữ đúng điểm hiện tại, vàng cho phép sai lệch 0,6 điểm phần trăm |
 | AIC | Chi phí AI bình quân mỗi người trả tiền | ≤ 28.000đ | 28.001-29.000đ | > 29.000đ | TỰ TÍNH: xem phép tính AIC | Chi phí bình quân hiện tại 28.000đ; trên 29.000đ lãi gộp tháng thấp hơn 70.000đ nên không còn hoàn vốn CAC trong 6 tháng |
 | W1 | Retention W1 | ≥ 55% | 45-54,9% | < 45% | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 11/01/2027 | Khối 2 có đợt 58/55/49; 55% tách đợt tốt khỏi đợt sau chiến dịch chỉ đạt 49% |
-| G1 | Người trả tiền cuối tháng | ≥ 650 | 610-649 | < 610 | TỰ TÍNH: xem phép tính G1 | Số hiện tại 610; xanh yêu cầu thêm 40 người, xấp xỉ 6,6% tăng trưởng |
+| G1 | Người trả tiền cuối tháng | chưa có mốc | chưa có mốc | chưa có mốc | TỰ ĐO: chưa có mốc, đo 2 chu kỳ tháng từ 14/12/2026, dự kiến có mốc ngày 14/02/2027 | Một điểm 610 người trong Khối 2 chưa đủ để phân biệt dao động tháng với xu hướng; cần thêm 2 chu kỳ |
 | GM1 | Hoàn vốn CAC | ≤ 6 tháng | 6-8 tháng | > 8 tháng | TỰ TÍNH: xem phép tính GM1 | Mục tiêu Khối 1 yêu cầu hoàn vốn CAC tối đa 6 tháng |
 
 ## Phép tính TỰ TÍNH
@@ -43,9 +43,3 @@ Mỗi ngưỡng TỰ TÍNH một mục `### <id>`. Suy ngược từ Khối 1 c�
 - Cách tính máy: 420000 ÷ 71000 = 5,92 tháng.
 - Mục tiêu Khối 1: hoàn vốn ≤ 6 tháng, nên xanh là ≤ 6 tháng.
 
-### G1
-
-- Hệ thống bắt đầu có 610 người trả tiền.
-- Mốc vàng giữ 610-649 người; đỏ dưới 610.
-- Mốc xanh 650 = 610 người + 40 người, tức ≈ 6,6% tăng so với 610 người.
-- Đây là mục tiêu giai đoạn 90 ngày, không phải mục tiêu tự tính kinh tế; cách tính chỉ minh họa mức tăng 40 người.

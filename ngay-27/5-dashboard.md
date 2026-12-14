@@ -15,7 +15,7 @@
 | VẬN HÀNH | P1 | Dùng thử → trả tiền | 5,1% theo Khối 2 | ≥5,1 / 4,5-5,09 / <4,5 | TỰ ĐO | G1 · trễ 4-8 tuần | XANH |
 | VẬN HÀNH | AIC | Chi phí AI bình quân | Không có số tháng đầu trong Khối 2 | ≤28.000 / 28.001-29.000 / >29.000 | TỰ TÍNH | GM1 · trễ 0-1 tháng | XÁM |
 | VẬN HÀNH | W1 | Retention W1 | Đợt sau chiến dịch: 49/100 = 49% | ≥55 / 45-54,9 / <45 | TỰ ĐO | R1 · trễ 5-6 tuần | VÀNG |
-| KẾT QUẢ | G1 | Người trả tiền cuối tháng | 610 người | ≥650 / 610-649 / <610 | TỰ TÍNH | — | VÀNG |
+| KẾT QUẢ | G1 | Người trả tiền cuối tháng | 610 người | Chưa có mốc / Chưa có mốc / Chưa có mốc | TỰ ĐO | — | XÁM |
 | KẾT QUẢ | GM1 | Hoàn vốn CAC | Không tính được nếu thiếu chi phí AI tháng đầu | ≤6 / 6-8 / >8 | TỰ TÍNH | — | XÁM |
 
 ## 5 luật (⏹ = luật ngừng)
@@ -46,3 +46,4 @@
 | H1 · Tỷ lệ người dùng nặng | Gắn sự kiện >=4 biên bản/tuần và xuất nhóm người trả tiền | 11/01/2027 |
 | AIC · Chi phí AI bình quân | Xuất hóa đơn API theo tháng và ghép với số người trả tiền hoạt động bình quân | 31/01/2027 |
 | GM1 · Hoàn vốn CAC | Cần AIC theo tháng và chi phí thu hút khách mới theo cùng cohort | 31/01/2027 |
+| G1 · Người trả tiền cuối tháng | Đo thêm 2 chu kỳ tháng; 610 hiện tại chỉ là một điểm dữ liệu, chưa đủ phân biệt dao động với xu hướng | 14/02/2027 |
