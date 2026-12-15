@@ -37,4 +37,4 @@
 
 ## Guardrail
 
-- Khi đẩy P1 lên trên 5,1%, AIC không được vượt 33.700đ/người/tháng; nếu vượt thì đợt tăng chuyển đổi không tính là thắng.
+- Khi đẩy P1 lên trên 5,1%, AIC không được vượt 29.000đ/người/tháng; nếu vượt thì đợt tăng chuyển đổi không tính là thắng.

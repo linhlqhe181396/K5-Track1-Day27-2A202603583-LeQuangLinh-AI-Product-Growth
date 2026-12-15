@@ -115,5 +115,5 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
 - Đèn bật trước: R1 · Retention W6 đang 13% màu ĐỎ
-- Luật chạy đầu tiên: Chưa có luật nào đủ điều kiện; Luật 2 sẽ chạy đầu tiên nếu R1 dưới 30% trong 2 đợt liên tiếp (hiện có 1 đợt ở 13%)
+- Luật chạy đầu tiên: Chưa luật nào đủ điều kiện; Luật 2 là luật kế tiếp cần theo dõi, vì chỉ 1/3 cohort R1 dưới 30% (13%), chưa có 2 cohort liên tiếp, và Khối 2 không nêu cỡ mẫu ≥300
 - Tôi sẽ KHÔNG: Mở rộng chương trình thưởng giới thiệu khi chưa xác nhận retention của 2 đợt liên tiếp
